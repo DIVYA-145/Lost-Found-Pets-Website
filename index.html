@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PetFinder — Lost & Found Pets</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="logo1.png" alt="PetFinder logo" />
+        <span>PetFinder</span>
+      </div>
+
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="lost-pets.html">Lost Pets</a>
+        <a href="found-pets.html">Found Pets</a>
+        <a href="add-pet.html">Add Pet</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+  <!-- Hero / Banner with Carousel -->
+  <section class="hero">
+    <div class="hero-slider">
+      <!-- Slide 1 -->
+      <div class="hero-slide active" style="background-image: url('pic3.png');">
+        <div class="overlay"></div>
+        <div class="hero-content">
+          <h1>Find Your Furry Friend — Help Reunite Lost Pets</h1>
+          <p>Join our mission to help lost pets find their way home. Report a lost or found pet easily.</p>
+          <div class="hero-buttons">
+            <button class="btn-primary" onclick="window.location.href='add-pet.html?mode=lost'">Report Lost Pet</button>
+            <button class="btn-primary" onclick="window.location.href='add-pet.html?mode=found'">Report Found Pet</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="hero-slide" style="background-image: url('pic222.png');">
+        <div class="overlay"></div>
+        <div class="hero-content">
+          <h1>Every Paw Deserves to Be Found</h1>
+          <p>Your small action can make a big difference — help families reunite with their pets.</p>
+          <div class="hero-buttons">
+            <button class="btn-primary" onclick="window.location.href='lost-pets.html'">View Lost Pets</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="hero-slide" style="background-image: url('pic1.png');">
+        <div class="overlay"></div>
+        <div class="hero-content">
+          <h1>See a Pet? Report It!</h1>
+          <p>Found a stray or injured pet? Post it here to help locate its family.</p>
+          <div class="hero-buttons">
+            <button class="btn-primary" onclick="window.location.href='found-pets.html'">View Found Pets</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <!-- Recently Reported Lost Pets -->
+  <section class="section">
+    <div class="section-header">
+      <h2>Recently Reported Lost Pets</h2>
+      <a class="see-all" href="lost-pets.html">See all</a>
+    </div>
+    <div id="recentLost" class="cards-grid">
+      <div class="card placeholder">No reports yet</div>
+    </div>
+  </section>
+
+  <!-- Recently Found Pets -->
+  <section class="section">
+    <div class="section-header">
+      <h2>Recently Found Pets</h2>
+      <a class="see-all" href="found-pets.html">See all</a>
+    </div>
+    <div id="recentFound" class="cards-grid">
+      <div class="card placeholder">No reports yet</div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section testimonials">
+    <h2>What People Say</h2>
+    <div class="testimonials-grid">
+      <div class="testimonial">
+        <img src="f1.png" alt="User photo">
+        <blockquote>“Thanks to PetFinder, we found our dog Max within days!”</blockquote>
+        <cite>— Sarah K.</cite>
+      </div>
+      <div class="testimonial">
+        <img src="f2.png" alt="User photo">
+        <blockquote>“This site helped me return a lost cat to its owner.”</blockquote>
+        <cite>— Daniel P.</cite>
+      </div>
+      <div class="testimonial">
+        <img src="f3.png" alt="User photo">
+        <blockquote>“Easy to use and very helpful community.”</blockquote>
+        <cite>— Priya S.</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section about">
+    <h2>About Us</h2>
+    <p>PetFinder is a community-driven platform designed to help reunite lost pets with their families. We make reporting and discovering lost or found pets simple, fast and local.</p>
+  </section>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms</a>
+    </div>
+
+    <div class="footer-socials">
+      <a href="#"><img src="face.png" alt="Facebook"></a>
+      <a href="#"><img src="twitt.png" alt="Twitter"></a>
+      <a href="#"><img src="insta.png" alt="Instagram"></a>
+    </div>
+
+    <p class="footer-copy">© 2025 <strong>PetFinder</strong>. All Rights Reserved.</p>
+  </div>
+</footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

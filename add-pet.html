@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Report Pet — PetFinder</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="add-pet-page">
+
+  <!-- Header -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="logo1.png" alt="PetFinder logo" />
+        <span>PetFinder</span>
+      </div>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="lost-pets.html">Lost Pets</a>
+        <a href="found-pets.html">Found Pets</a>
+        <a href="add-pet.html" class="active">Add Pet</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Form Section -->
+  <section class="form-section">
+    <div class="form-card">
+      <h1 id="formTitle">Report a Lost Pet</h1>
+      <p class="form-subtitle">Help us reunite pets with their families. Fill out the form below to report a lost or found animal.</p>
+
+      <form id="addPetForm">
+        <div class="form-grid">
+
+          <label>Pet Name *</label>
+          <input type="text" name="name" placeholder="Enter pet's name" required>
+
+          <label>Pet Type *</label>
+          <select name="type" id="petType" required>
+            <option value="">Select</option>
+            <option value="Dog">Dog</option>
+            <option value="Cat">Cat</option>
+            <option value="Other">Other</option>
+          </select>
+
+          <div id="breedContainer"></div>
+
+          <label>Color *</label>
+          <select name="color" id="colorSelect" required>
+            <option value="">Select Color</option>
+            <option value="Black">Black</option>
+            <option value="White">White</option>
+            <option value="Brown">Brown</option>
+            <option value="Golden">Golden</option>
+            <option value="Gray">Gray</option>
+            <option value="Other">Other</option>
+          </select>
+          <div id="customColorContainer"></div>
+
+          <label>Size *</label>
+          <select name="size" id="sizeSelect" required>
+            <option value="">Select Size</option>
+            <option value="Small">Small</option>
+            <option value="Medium">Medium</option>
+            <option value="Large">Large</option>
+            <option value="Other">Other</option>
+          </select>
+          <div id="customSizeContainer"></div>
+
+          <label>Gender *</label>
+          <select name="gender" required>
+            <option value="">Select Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+          </select>
+
+          <label>Date <span id="dateLabel">Lost</span> *</label>
+          <input type="date" name="date" required>
+
+          <label><span id="locationLabel">Lost</span> Location *</label>
+          <input type="text" name="location" placeholder="Enter location" required>
+
+          <label>Description</label>
+          <textarea name="description" placeholder="Describe the pet or situation"></textarea>
+
+          <label>Upload Image</label>
+          <input type="file" name="image" accept="image/*">
+
+          <label>Microchip / Tag ID (optional)</label>
+          <input type="number" name="tagId" placeholder="Enter microchip or tag ID">
+
+          <label>Contact Number *</label>
+          <input type="text" name="contact" placeholder="10-digit mobile number" required>
+
+          <button type="submit" class="btn-primary">Submit Report</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <small>© 2025 PetFinder. All Rights Reserved.</small>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
